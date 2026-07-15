@@ -37,6 +37,7 @@ public class ProdutosDAO {
 
     }
 
+    // Funcionalidade: listar produtos do banco de dados
     public ArrayList<ProdutosDTO> listarProdutos() {
         try {
             conn = new conectaDAO().connectDB();
