@@ -149,6 +149,7 @@ public class cadastroVIEW extends javax.swing.JFrame {
         produto.setStatus(status);
         
         ProdutosDAO produtodao = new ProdutosDAO();
+        // Mensagem de sucesso ou erro exibida pelo ProdutosDAO
         produtodao.cadastrarProduto(produto);
         
     }//GEN-LAST:event_btnCadastrarActionPerformed
